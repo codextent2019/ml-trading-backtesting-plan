@@ -6,7 +6,7 @@
 ---
 
 ## Project Objective
-Design a reproducible, leakage-free machine-learning trading backtest in Python (VS Code) that maximizes research rigor within a **£750 budget cap** by building on proven open-source quant infrastructure rather than writing an execution engine from scratch.
+Design a reproducible, leakage-free machine-learning trading backtest in Python (VS Code) that maximizes research by building on proven open-source quant infrastructure rather than writing an execution engine from scratch.
 
 ---
 
